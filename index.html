@@ -93,6 +93,7 @@ section{padding:96px 0}
 
 /* story */
 .story .split{align-items:start}
+.then{display:grid;grid-template-columns:1fr 1fr;gap:14px}.then figure{margin:0}.then img{aspect-ratio:9/16;max-height:none;object-position:50% 20%}.then figcaption{margin-top:8px;font-size:.85rem;color:#aaa}
 .story p{color:var(--soft)}
 .story p strong{color:#fff}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:56px 0 0;background:var(--line);border:2px solid var(--line)}
@@ -221,7 +222,10 @@ footer a:hover{color:#fff;text-decoration:underline}
           <p>In June 2022 I got back in the gym for real, and that's when all the learning and research started. It took me <strong>over two years to bench 225</strong>. Now my max is 275, and I'm going for 305.</p>
           <p>I didn't do this alone, and most people can't. I have coaches of my own. That's why I coach: I love helping people, and you still need guidance.</p>
         </div>
-        <img src="img/andy-side.jpg" alt="Andy at the start line of the Las Vegas Rock 'n' Roll Marathon" width="720" height="960" loading="lazy">
+        <div class="then">
+          <figure><img src="img/andy-2014.jpg" alt="Andy in 2014 in a gray T-shirt and jean shorts in front of a zoo sign" width="384" height="846" loading="lazy"><figcaption>2014, starting over</figcaption></figure>
+          <figure><img src="img/andy-side.jpg" alt="Andy at the start line of the Las Vegas Rock 'n' Roll Marathon" width="720" height="960" loading="lazy"><figcaption>2016, marathon start line</figcaption></figure>
+        </div>
       </div>
       <div class="stats">
         <div><b>13</b><span>half marathons finished</span></div>
