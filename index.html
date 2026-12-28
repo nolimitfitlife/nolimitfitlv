@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action https://app.kit.com https://nolimit-fitness-2.kit.com; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NoLimit Fitness | Andy Stewart, Las Vegas Online Fitness Coach</title>
@@ -122,6 +122,20 @@ summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:30px;c
 details[open] summary::after{content:"–"}
 details p{color:var(--soft);max-width:46em}
 .faq .wrap{max-width:900px}
+
+/* newsletter */
+.news{background:var(--bg2);border-top:1px solid var(--line)}
+.news .wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px;align-items:center;max-width:1040px}
+.news img{width:200px}
+.news .intro{margin:16px 0 24px}
+.news form{display:flex;flex-wrap:wrap;gap:12px;max-width:600px}
+.news label{flex-basis:100%;font-weight:600;font-size:15px}
+.news input{flex:1 1 240px;min-height:52px;padding:0 16px;border-radius:6px;border:2px solid #777;background:#000;color:#fff;font:17px Inter,system-ui,sans-serif}
+.news input::placeholder{color:#a5a5a5}
+.news input:focus-visible,.news button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.news button{cursor:pointer}
+.news .fine{margin:14px 0 0;color:var(--soft);font-size:15px}
+@media(max-width:760px){.news .wrap{grid-template-columns:1fr;gap:24px}.news img{width:120px}}
 
 /* apply */
 .apply{background:#000 url("img/andy-coaching.jpg") center 25%/cover;position:relative;padding:130px 0;border-top:6px solid var(--red)}
@@ -259,6 +273,23 @@ footer a:hover{color:#fff;text-decoration:underline}
       <details><summary>I'm starting over. Is that OK?</summary><p>Yes. I've started over myself. I'd rather know where you're really starting than where you think you should be, so be honest on the application and we'll go from there.</p></details>
       <details><summary>Do you guarantee results?</summary><p>No, and be careful with anybody who does. Your results come down to your effort and how consistent you are. My job is to give you a plan, keep you accountable and push you. Your job is to show up.</p></details>
       <details><summary>What happens after I apply?</summary><p>I read every application myself and get back to you within 24 hours. If it looks like a fit, I'll send you a link to pick a time for a quick call.</p></details>
+    </div>
+  </section>
+
+  <section class="news" id="newsletter">
+    <div class="wrap">
+      <img src="img/badge-newsletter.png" alt="" width="400" height="400" loading="lazy">
+      <div>
+        <div class="kicker">Weekly newsletter</div>
+        <h2>Get my weekly email</h2>
+        <p class="intro">Every week I send you one update from my own training, one tip you can use at the gym and a recipe of the week. It's free.</p>
+        <form action="https://app.kit.com/forms/KIT_FORM_ID/subscriptions" method="post" target="_blank">
+          <label for="news-email">Your email address</label>
+          <input id="news-email" type="email" name="email_address" autocomplete="email" placeholder="you@email.com" required>
+          <button class="btn" type="submit">Sign me up</button>
+        </form>
+        <p class="fine">You can unsubscribe any time.</p>
+      </div>
     </div>
   </section>
 
